@@ -1,0 +1,40 @@
+INTEGRACIÓN CON MOODLE (ISTPET)
+================================
+
+Opción 1: Si el chatbot está en un servidor (Render/Railway/etc.)
+-----------------------------------------------------------------
+1. En Moodle, entra a tu curso.
+2. Activa "Editar modo" (botón superior derecho).
+3. Agrega una actividad o recurso → "Página" o "Etiqueta".
+4. En el editor HTML, usa la siguiente etiqueta iframe:
+
+   <iframe src="https://tu-app.render.com" 
+           width="100%" height="600px" 
+           style="border: none; border-radius: 16px;
+                  box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+   </iframe>
+
+   (cambia la URL por la de tu app desplegada)
+
+5. Guarda los cambios.
+
+
+Opción 2: Si el chatbot corre en tu PC local
+---------------------------------------------
+Opción 2a: Como enlace externo
+  1. En Moodle, agrega un "Recurso" → "URL".
+  2. Pon la URL: http://localhost:5000
+  3. Esto funciona solo si ambos están en la misma PC.
+
+Opción 2b: Como bloque HTML
+  1. En Moodle, ve a Administración del sitio → Apariencia → Bloques.
+  2. Agrega un bloque HTML en tu curso.
+  3. En el contenido, pega un enlace: <a href="http://localhost:5000" target="_blank">Chatbot Salud</a>
+
+
+Opción 3: Demostración en vivo (recomendado para evaluación)
+-------------------------------------------------------------
+1. Corre el chatbot en tu PC.
+2. En la clase, muestras la ventana del navegador con el chat.
+3. Explicas la arquitectura: Flask + Gemini API + RAG + ChromaDB.
+4. Haces preguntas en vivo para demostrar el RAG.

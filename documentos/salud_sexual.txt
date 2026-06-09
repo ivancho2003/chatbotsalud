@@ -1,0 +1,62 @@
+SALUD SEXUAL Y REPRODUCTIVA
+
+1. SALUD SEXUAL:
+- La salud sexual es un estado de bienestar físico, emocional, mental y social relacionado con la sexualidad.
+- Requiere un enfoque positivo y respetuoso hacia la sexualidad y las relaciones sexuales.
+- Incluye la capacidad de tener experiencias sexuales placenteras y seguras, libres de coerción, discriminación y violencia.
+
+2. MÉTODOS ANTICONCEPTIVOS:
+- HORMONALES ORALES (pastillas): estrógeno + progestina o solo progestina. Eficacia 91-99% con uso perfecto. Requieren receta médica. Efectos: regula ciclo, reduce acné y dolor menstrual.
+- PARCHE ANTICONCEPTIVO: libera hormonas a través de la piel. Cambio semanal.
+- ANILLO VAGINAL: libera hormonas localmente. Cambio cada 3 semanas.
+- INYECCIÓN: Depo-Provera (cada 3 meses). Eficacia >99%.
+- IMPLANTE SUBDÉRMICO: varilla en el brazo que libera hormonas por 3-5 años. Eficacia >99%.
+- DIU (Dispositivo Intrauterino): DIU hormonal (Mirena, 5-7 años) o de cobre (10-12 años). Eficacia >99%. No hormonal = sin hormonas.
+- CONDÓN MASCULINO: 85% eficacia típica, 98% perfecto. Único método que previene ETS además del embarazo.
+- CONDÓN FEMENINO: 79% eficacia típica, 95% perfecto.
+- ESPERMICIDAS: baja eficacia solos (72%), mejores combinados con condón.
+- DIAFRAGMA: barrera cervical con espermicida. 88% eficacia.
+- ANTICONCEPCIÓN DE EMERGENCIA (pastilla del día después): Levonorgestrel (hasta 72h), eficacia 89%. Acetato de Ulipristal (hasta 120h), eficacia 98%. No es abortiva, previene ovulación. No usar como método regular.
+- ESTERILIZACIÓN: ligadura de trompas (mujer), vasectomía (hombre). Permanentes (>99% eficacia).
+- MÉTODOS NATURALES: ritmo/calendario, temperatura basal, moco cervical. Baja eficacia típica (76%). No protegen de ETS.
+
+3. ENFERMEDADES DE TRANSMISIÓN SEXUAL (ETS):
+- VIH/SIDA: virus que ataca el sistema inmune (células CD4). Transmisión: sexual, sanguínea, vertical (madre-hijo). No tiene cura pero tratamiento antirretroviral controla la infección. Prevención: condón, PrEP (profilaxis pre-exposición), PEP (profilaxis post-exposición <72h).
+- CLAMIDIA: bacteria. Síntomas: secreción uretral, ardor al orinar. Puede ser asintomática. Curable con antibióticos (azitromicina, doxiciclina). No tratada puede causar infertilidad.
+- GONORREA: bacteria. Síntomas similares a clamidia. Curable con antibióticos (ceftriaxona + azitromicina). Cepas resistentes están aumentando.
+- SÍFILIS: bacteria (Treponema pallidum). Etapas: primaria (úlcera indolora), secundaria (erupción en palmas/plantas), latente, terciaria (neurológica, cardíaca). Curable con penicilina. Puede causar daño irreversible en etapas tardías.
+- VPH (Virus del Papiloma Humano): más de 100 tipos. Tipos de bajo riesgo: verrugas genitales. Tipos de alto riesgo (16, 18): cáncer cervicouterino, anal, de pene. No tiene cura, pero el sistema inmune lo elimina en mayoría de casos. Prevención: vacuna (9-45 años). Mujeres deben hacerse PAP regular.
+- HERPES GENITAL: virus HSV-1 o HSV-2. Ampollar dolorosas recurrentes en área genital. No tiene cura. Tratamiento antiviral (Aciclovir, Valaciclovir) reduce frecuencia y gravedad de brotes.
+- HEPATITIS B: virus que afecta el hígado. Puede ser aguda o crónica. Vacuna disponible (3 dosis). Tratamiento: antivirales para casos crónicos.
+- TRICOMONIASIS: parásito. Síntomas: flujo vaginal espumoso, mal olor, picazón. Curable con metronidazol.
+- Prevención de ETS: condón correcto y consistente, vacunación (VPH, hepatitis B), pruebas regulares, comunicación con la pareja.
+
+4. SALUD REPRODUCTIVA FEMENINA:
+- CICLO MENSTRUAL: promedio 28 días (rango 21-35). Días 1-5 (menstruación), día 14 (ovulación). El ciclo puede variar por estrés, ejercicio, peso, hormonas.
+- SÍNDROME PREMENSTRUAL (SPM): cambios de humor, hinchazón, sensibilidad mamaria, fatiga, antojos. Manejo: ejercicio, dieta baja en sal, analgésicos.
+- ENDOMETRIOSIS: tejido endometrial fuera del útero. Dolor pélvico severo, dolor menstrual incapacitante, dolor durante relaciones sexuales, infertilidad. Tratamiento: hormonas, analgésicos, cirugía.
+- MIOMAS UTERINOS: tumores benignos del útero. Pueden causar sangrado abundante, dolor, presión. Tratamiento: observación, medicación, procedimientos mínimamente invasivos, cirugía.
+- SÍNDROME DE OVARIO POLIQUÍSTICO (SOP): desequilibrio hormonal. Ciclos irregulares, exceso de andrógenos, ovarios con múltiples quistes pequeños. Asociado a resistencia a insulina. Tratamiento: anticonceptivos orales, metformina, cambios en estilo de vida.
+- MENOPAUSIA: cese de la menstruación (>12 meses sin periodo). Edad promedio 51 años. Síntomas: bochornos, sudores nocturnos, sequedad vaginal, cambios de humor, insomnio. Tratamiento: terapia de reemplazo hormonal (TRH), lubricantes vaginales, suplementos de calcio y vitamina D.
+
+5. SALUD REPRODUCTIVA MASCULINA:
+- DISFUNCIÓN ERÉCTIL: incapacidad para lograr o mantener una erección. Causas: vasculares, neurológicas, psicológicas, medicamentos. Tratamiento: inhibidores de PDE5 (Sildenafil, Tadalafil), terapia psicológica, tratamiento de causa subyacente.
+- HIPERPLASIA PROSTÁTICA BENIGNA (HBP): agrandamiento de la próstata. Síntomas: dificultad para orinar, flujo débil, urgencia urinaria, micción nocturna. Tratamiento: alfabloqueantes, inhibidores de 5-alfa-reductasa, cirugía (RTU).
+- CÁNCER DE PRÓSTATA: más común en hombres >50 años. Tamizaje: PSA + tacto rectal. Tratamiento según etapa: vigilancia activa, cirugía, radioterapia, hormonoterapia.
+- HIPOESTROGENISMO/BAJA TESTOSTERONA: disminución de la función testicular. Síntomas: baja libido, disfunción eréctil, fatiga, pérdida de masa muscular, depresión. Tratamiento: reemplazo de testosterona si está indicado.
+
+6. EMBARAZO Y PARTO:
+- Señales de embarazo: ausencia de menstruación, náuseas matutinas, sensibilidad mamaria, fatiga. Confirmación: prueba de embarazo (orina o sangre).
+- CUIDADOS PRENATALES: consultas regulares (mensual hasta semana 28, quincenal hasta 36, semanal después), suplementos (ácido fólico, hierro), ultrasonidos, exámenes de laboratorio.
+- EXÁMENES EN EMBARAZO: grupo sanguíneo y Rh, VIH, sífilis, hepatitis B, glucosa (diabetes gestacional), toxoplasmosis, ultrasonido morfológico (semana 18-22).
+- SIGNOS DE ALARMA EN EMBARAZO: sangrado vaginal, dolor abdominal intenso, contracciones antes de tiempo, disminución de movimientos fetales, fiebre, dolor de cabeza intenso, visión borrosa, hinchazón repentina.
+- TIPOS DE PARTO: vaginal (con o sin epidural), cesárea (cuando hay complicaciones). Recuperación posparto: 6-8 semanas.
+- LACTANCIA MATERNA: exclusiva primeros 6 meses, complementaria hasta 2 años. Beneficios: nutrientes óptimos, anticuerpos, vínculo madre-hijo. Problemas comunes: grietas, mastitis (inflamación/infección de la mama que requiere tratamiento médico).
+- DEPRESIÓN POSTPARTO: afecta 10-15% de madres. Síntomas: tristeza intensa, ansiedad, insomnio, pensamientos negativos. Requiere tratamiento profesional. No es la "baby blues" (que dura pocos días).
+
+7. SALUD SEXUAL EN LA ADOLESCENCIA:
+- La educación sexual integral es un derecho. Proporciona información precisa y basada en evidencia.
+- Los adolescentes tienen derecho a acceder a servicios de salud sexual confidenciales.
+- Es normal tener preguntas sobre desarrollo sexual, identidad y orientación.
+- El consentimiento es esencial: toda actividad sexual debe ser voluntaria y con plena capacidad de decidir.
+- Recursos: consultar con profesional de salud, líneas de ayuda para adolescentes.

@@ -1,0 +1,155 @@
+ENFERMEDADES Y CONDICIONES MÉDICAS
+
+1. GRIPE (INFLUENZA):
+- Causa: virus influenza A o B.
+- Síntomas: fiebre alta (>38°C), dolor muscular generalizado, fatiga intensa, tos seca, dolor de garganta, congestión nasal, dolor de cabeza.
+- Transmisión: gotículas respiratorias al toser/estornudar, contacto con superficies contaminadas.
+- Contagioso desde 1 día antes hasta 7 días después de síntomas.
+- Tratamiento: reposo, hidratación abundante, antitérmicos (paracetamol, ibuprofeno). Antivirales (oseltamivir) solo con receta médica en casos severos.
+- Prevención: vacuna anual contra influenza.
+- Duración: 5-7 días, pero la tos puede persistir 2 semanas.
+- Complicaciones: neumonía, sinusitis, otitis, deshidratación.
+
+2. RESFRIADO COMÚN:
+- Causa: generalmente rinovirus (más de 200 virus posibles).
+- Síntomas: estornudos, congestión nasal, secreción nasal, dolor de garganta leve, tos leve, malestar general. Raramente fiebre en adultos.
+- Contagioso: 1-2 días antes hasta 5-7 días después.
+- Tratamiento: descongestionantes, analgésicos, reposo, líquidos calientes, miel para la tos.
+- No requiere antibióticos (es viral).
+- Duración: 7-10 días.
+- Prevención: lavado de manos frecuente, evitar contacto cercano con enfermos.
+
+3. DIABETES MELLITUS:
+- TIPO 1: enfermedad autoinmune donde el páncreas no produce insulina. Aparece generalmente en niños y jóvenes. Requiere insulina externa de por vida. Causa: genética + factores ambientales.
+- TIPO 2: el cuerpo desarrolla resistencia a la insulina. Relacionada con obesidad, sedentarismo, mala alimentación. Se controla con dieta, ejercicio y medicación oral (metformina). Puede requerir insulina en etapas avanzadas.
+- Síntomas comunes: sed excesiva (polidipsia), orina frecuente (poliuria), pérdida de peso inexplicable, visión borrosa, fatiga, hormigueo en manos/pies, cicatrización lenta.
+- Complicaciones crónicas: retinopatía diabética (ceguera), nefropatía (insuficiencia renal), neuropatía (daño nervioso), pie diabético (amputaciones), enfermedades cardiovasculares.
+- Hipoglucemia (baja azúcar): mareo, sudor frío, temblor, confusión. Tratar con azúcar/ jugo/glucosa.
+- Hiperglucemia (alta azúcar): sed intensa, orina frecuente, aliento afrutado. Requiere ajuste de medicación.
+- Prevención tipo 2: dieta balanceada, ejercicio regular (30 min/día), mantener peso saludable, no fumar.
+
+4. HIPERTENSIÓN ARTERIAL:
+- Presión arterial: sistólica (alta) ≥130 mmHg y/o diastólica (baja) ≥80 mmHg.
+- "El asesino silencioso": generalmente asintomática por años.
+- Factores de riesgo: obesidad, sedentarismo, consumo excesivo de sal (>5g/día), alcohol, tabaco, estrés, edad, antecedentes familiares.
+- Tratamiento: dieta DASH (baja en sodio, rica en frutas/verduras), ejercicio aeróbico 150 min/semana, medicamentos (IECA, ARA-II, diuréticos, betabloqueantes, calcioantagonistas).
+- Complicaciones: infarto de miocardio, accidente cerebrovascular, insuficiencia renal, daño ocular, aneurisma.
+- Monitoreo: medir presión regularmente, llevar registro. Meta: <130/80 mmHg.
+- Crisis hipertensiva: presión >180/120 mmHg requiere atención médica urgente.
+
+5. ASMA:
+- Enfermedad inflamatoria crónica de las vías respiratorias.
+- Síntomas: sibilancias (pito al respirar), disnea (falta de aire), opresión en el pecho, tos (especialmente nocturna o al ejercitarse).
+- Desencadenantes: alérgenos (polen, ácaros, pelo de animales), infecciones respiratorias, ejercicio, aire frío, humo, emociones fuertes.
+- Clasificación: intermitente, persistente leve, persistente moderada, persistente grave.
+- Tratamiento de rescate: broncodilatadores inhalados de acción corta (salbutamol).
+- Tratamiento de control: corticosteroides inhalados, broncodilatadores de acción larga, antileucotrienos.
+- Crisis asmática: usar inhalador de rescate cada 20 minutos por 1 hora. Si no mejora, buscar atención médica urgente.
+- No tiene cura, pero se controla eficazmente con tratamiento adecuado.
+
+6. COVID-19:
+- Causa: virus SARS-CoV-2.
+- Síntomas: fiebre, tos seca, fatiga, pérdida del gusto/olfato (anosmia), dificultad respiratoria, dolor de garganta, congestión nasal, diarrea, dolor muscular.
+- Transmisión: vía aérea (gotículas y aerosoles), contacto con superficies contaminadas.
+- Periodo de incubación: 2-14 días (promedio 5 días).
+- Complicaciones: neumonía viral, síndrome de dificultad respiratoria aguda, trombosis, COVID prolongado.
+- Prevención: vacunación completa con refuerzos, mascarillas en espacios cerrados, ventilación, lavado de manos.
+- Tratamiento: sintomático en casos leves (reposo, hidratación, antitérmicos). Casos graves requieren hospitalización, oxígeno, antivirales, corticosteroides.
+
+7. INFECCIÓN URINARIA:
+- Síntomas: ardor al orinar (disuria), necesidad frecuente de orinar (polaquiuria), orina turbia o con mal olor, orina con sangre, dolor pélvico o lumbar.
+- Causa: generalmente bacterias (E. coli del tracto intestinal).
+- Más común en mujeres por uretra más corta.
+- Factores de riesgo: relaciones sexuales, uso de espermicidas, diabetes, embarazo, menopausia, retención urinaria.
+- Tratamiento: antibióticos recetados por médico. Completar el ciclo aunque desaparezcan síntomas.
+- Prevención: beber abundante agua, orinar después de relaciones sexuales, limpieza de adelante hacia atrás, evitar retener orina.
+- Pielonefritis (infección renal): fiebre alta, escalofríos, dolor lumbar intenso, náuseas. Requiere tratamiento intravenoso urgente.
+
+8. DOLOR DE CABEZA (CEFALEA):
+- Tipos: tensional (por estrés, opresión en toda la cabeza), migraña (pulsátil, unilateral, con náuseas y sensibilidad a la luz/sonido), en racimos (intenso, unilateral, alrededor del ojo, episódico), sinusal (asociado a congestión nasal).
+- Causas comunes: estrés, fatiga visual, deshidratación, falta de sueño, cafeína, alcohol, alimentos procesados, cambios hormonales, sinusitis, tensión cervical.
+- Síntomas de alarma (requieren atención médica inmediata): dolor repentino e intenso "como un trueno", rigidez de nuca, fiebre alta, confusión, visión doble, convulsiones, dolor después de un golpe en la cabeza.
+- Tratamiento: reposo en habitación oscura y silenciosa, hidratación, compresa fría en la frente, analgésicos (paracetamol, ibuprofeno). Migrañas pueden requerir triptanes recetados.
+- Prevención: mantener horarios de sueño regulares, hidratación, evitar desencadenantes identificados, técnicas de relajación.
+- Si el dolor es recurrente (más de 15 días al mes), consultar a un neurólogo.
+
+9. CÁNCER (INFORMACIÓN GENERAL):
+- Crecimiento descontrolado de células anormales que pueden invadir otros tejidos.
+- Tipos comunes: cáncer de pulmón, mama, próstata, colon, piel, estómago, hígado, cervicouterino.
+- Factores de riesgo: tabaco (causa #1 prevenible), alcohol, obesidad, radiación UV, virus (VPH, hepatitis B/C), genética, edad.
+- Señales de alerta: pérdida de peso inexplicable, bultos, cambios en lunares, tos persistente, sangrado anormal, cambios en hábitos intestinales, fiebre recurrente.
+- Diagnóstico: biopsia, imágenes (radiografía, TAC, resonancia, ecografía), análisis de sangre (marcadores tumorales).
+- Tratamiento: cirugía, quimioterapia, radioterapia, inmunoterapia, terapia dirigida, hormonoterapia.
+- Prevención: no fumar, dieta saludable, ejercicio, protección solar, vacunas (VPH, hepatitis B), tamizaje regular.
+- La detección temprana mejora significativamente el pronóstico.
+
+10. ENFERMEDAD CARDIOVASCULAR:
+- Incluye: cardiopatía coronaria (infarto), insuficiencia cardíaca, arritmias, enfermedad valvular.
+- Infarto de miocardio: dolor opresivo en el pecho que irradia a brazo izquierdo, mandíbula o espalda, dificultad para respirar, sudoración fría, náuseas. Emergencia: llamar a 911, masticar aspirina (si no está contraindicada).
+- Factores de riesgo: colesterol alto, hipertensión, diabetes, tabaquismo, obesidad, sedentarismo, estrés.
+- Prevención: dieta mediterránea, ejercicio regular, control de peso, no fumar, controlar presión y colesterol.
+
+11. ACCIDENTE CEREBROVASCULAR (ACV/DERRAME):
+- Isquémico (coágulo obstruye arteria) o hemorrágico (rotura de vaso).
+- Síntomas (actuar RÁPIDO): Rostro caído, Alteración del habla, Pérdida de fuerza en un brazo, Inmediatamente llamar a emergencias, Observar la hora de inicio.
+- Emergencia médica: cada minuto cuenta. El tratamiento temprano salva tejido cerebral.
+- Factores de riesgo: hipertensión, diabetes, colesterol, tabaquismo, obesidad, fibrilación auricular.
+- Secuelas: parálisis, problemas del habla, pérdida de memoria. La rehabilitación temprana mejora la recuperación.
+
+12. ARTRITIS Y ARTROSIS:
+- Artritis reumatoide: enfermedad autoinmune que causa inflamación de articulaciones (manos, muñecas, rodillas). Dolor, hinchazón, rigidez matutina.
+- Artrosis (osteoartritis): desgaste del cartílago articular por envejecimiento. Dolor al moverse, mejora con reposo.
+- Tratamiento: antiinflamatorios, fisioterapia, ejercicio de bajo impacto (natación), pérdida de peso, calor/frío local. Casos severos: reemplazo articular.
+
+13. ANEMIA:
+- Disminución de glóbulos rojos o hemoglobina.
+- Síntomas: fatiga, palidez, debilidad, falta de aire, mareo, uñas quebradizas, palpitaciones.
+- Causas: deficiencia de hierro (más común), deficiencia de vitamina B12, pérdida de sangre crónica, enfermedades crónicas, genéticas (anemia falciforme, talasemia).
+- Tratamiento: suplementos de hierro o B12, tratar la causa subyacente, dieta rica en hierro (carnes rojas, espinacas, legumbres, acompañar con vitamina C para mejorar absorción).
+
+14. ENFERMEDADES DE TRANSMISIÓN SEXUAL:
+- VIH/SIDA: virus que ataca el sistema inmunológico. Prevención: condón, PrEP, PEP post-exposición. Tratamiento: antirretrovirales (controlan pero no curan).
+- VPH (Virus del Papiloma Humano): causa verrugas genitales y cáncer cervicouterino. Prevención: vacuna. Mayoría de infecciones desaparecen solas.
+- Sífilis: úlceras genitales, erupción cutánea, síntomas neurológicos en etapas tardías. Curable con penicilina.
+- Gonorrea y Clamidia: secreción uretral, ardor al orinar. Curables con antibióticos.
+- Hepatitis B: transmisión sexual y sanguínea. Vacuna disponible.
+- Herpes genital: ampollas dolorosas recurrentes. No tiene cura, pero hay tratamiento antiviral.
+
+15. TUBERCULOSIS:
+- Infección bacteriana (Mycobacterium tuberculosis) que afecta principalmente pulmones.
+- Síntomas: tos crónica (>3 semanas) con flema, fiebre vespertina, sudores nocturnos, pérdida de peso, fatiga.
+- Transmisión: vía aérea al toser o estornudar.
+- Tratamiento: antibióticos por 6 meses (rifampicina, isoniacida, pirazinamida, etambutol). Completar el tratamiento es crucial para evitar resistencia.
+- Prevención: vacuna BCG en recién nacidos, ventilación, detección temprana.
+
+16. OBESIDAD:
+- IMC ≥ 30. Causada por exceso calórico, sedentarismo, factores genéticos y ambientales.
+- Complicaciones: diabetes, hipertensión, enfermedades cardiovasculares, apnea del sueño, artrosis, ciertos cánceres, problemas de autoestima.
+- Tratamiento: cambios en estilo de vida (dieta balanceada, ejercicio 150-300 min/semana), terapia conductual, medicamentos (en casos seleccionados), cirugía bariátrica (casos severos con IMC >40 o >35 con comorbilidades).
+- Pérdida de peso saludable: 0.5-1 kg por semana.
+
+17. ENFERMEDAD RENAL CRÓNICA:
+- Pérdida progresiva de la función renal (filtración glomerular <60 mL/min por >3 meses).
+- Causas: diabetes (causa #1), hipertensión, glomerulonefritis, poliquistosis renal.
+- Síntomas avanzados: hinchazón (edema), fatiga, náuseas, picazón, calambres, orina espumosa.
+- Tratamiento: control estricto de presión y diabetes, dieta baja en proteínas/sodio/potasio/fósforo, medicamentos protectores renales.
+- Etapa terminal requiere diálisis (hemodiálisis o diálisis peritoneal) o trasplante renal.
+
+18. EPOC (ENFERMEDAD PULMONAR OBSTRUCTIVA CRÓNICA):
+- Causada principalmente por tabaquismo.
+- Síntomas: tos crónica con flema, falta de aire progresiva, sibilancias.
+- Tratamiento: dejar de fumar (lo más importante), broncodilatadores inhalados, corticosteroides, oxígeno suplementario en etapas avanzadas, rehabilitación pulmonar.
+- Exacerbaciones: empeoramiento repentino que requiere tratamiento médico urgente.
+
+19. HIPOTIROIDISMO:
+- Producción insuficiente de hormonas tiroideas (T3 y T4).
+- Síntomas: fatiga, aumento de peso, piel seca, caída de cabello, intolerancia al frío, estreñimiento, depresión, bradicardia.
+- Diagnóstico: TSH elevada, T4 baja.
+- Tratamiento: levotiroxina (reemplazo hormonal) de por vida. Ajuste periódico según niveles.
+
+20. ENFERMEDAD DE ALZHEIMER:
+- Demencia neurodegenerativa progresiva, más común en >65 años.
+- Síntomas tempranos: pérdida de memoria a corto plazo, desorientación, cambios de personalidad, dificultad para realizar tareas familiares.
+- Etapas avanzadas: pérdida de lenguaje, incapacidad para reconocer familiares, dependencia total.
+- No tiene cura. Tratamiento: inhibidores de colinesterasa (donepecilo, rivastigmina) para retrasar síntomas, terapias de estimulación cognitiva, apoyo al cuidador.
+- Factores protectores: estimulación cognitiva, actividad física, dieta mediterránea, control cardiovascular.

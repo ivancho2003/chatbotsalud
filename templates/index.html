@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saluda AI - Asistente Médico Inteligente</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="header-left">
+                <div class="avatar">
+                    <img src="{{ url_for('static', filename='logo.jpeg') }}" alt="Logo" class="avatar-img">
+                </div>
+                <div>
+                    <h1>Saluda <span class="badge-ai">AI</span></h1>
+                    <span class="status">Asistente Médico · En línea</span>
+                </div>
+            </div>
+            <button id="btnLimpiar" class="btn-icon" title="Limpiar conversación">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                    <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot">
+                <div class="message-content">
+                    <p>¡Bienvenido a <strong>Saluda AI</strong>! <span class="icon-med">⚕️</span></p>
+                    <p>Soy un asistente impulsado por <strong>Inteligencia Artificial</strong> con conocimiento en:</p>
+                    <ul>
+                        <li>🏥 Primeros auxilios y emergencias</li>
+                        <li>🩺 Enfermedades y síntomas comunes</li>
+                        <li>🥗 Nutrición y alimentación saludable</li>
+                        <li>🧠 Salud mental y bienestar</li>
+                    </ul>
+                    <p class="disclaimer">⚠️ <em>Información de referencia. No reemplaza una consulta médica profesional.</em></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="sugerencias" id="sugerencias">
+            <button class="chip" data-msg="¿Cómo hacer RCP?">🫀 RCP</button>
+            <button class="chip" data-msg="Síntomas de diabetes">🩸 Diabetes</button>
+            <button class="chip" data-msg="Qué comer para bajar el colesterol">🥑 Colesterol</button>
+            <button class="chip" data-msg="Cómo controlar la ansiedad">🧘 Ansiedad</button>
+            <button class="chip" data-msg="Primeros auxilios para quemaduras">🔥 Quemaduras</button>
+        </div>
+
+        <div class="chat-input">
+            <textarea id="mensajeInput" rows="1" placeholder="Consulta sobre salud..." maxlength="500"></textarea>
+            <button id="btnMicro" class="btn-micro" title="Hablar">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                    <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                    <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+                </svg>
+            </button>
+            <button id="btnEnviar" class="btn-enviar">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

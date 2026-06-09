@@ -1,0 +1,72 @@
+MEDICAMENTOS COMUNES Y SU USO
+
+1. ANALGÉSICOS Y ANTITÉRMICOS (para dolor y fiebre):
+- PARACETAMOL (Acetaminofén): dolor leve-moderado, fiebre. No antiinflamatorio. Dosis adultos: 500-1000mg cada 6-8h. Máximo 3000mg/día. Tóxico para el hígado en sobredosis. Seguro en embarazo.
+- IBUPROFENO: antiinflamatorio no esteroideo (AINE). Dolor, fiebre, inflamación. Dosis adultos: 400-600mg cada 6-8h. Tomar con comida. Contraindicado en úlcera gástrica, insuficiencia renal, asma sensible a aspirina.
+- NAPROXENO: AINE similar a ibuprofeno pero más duradero (cada 12h). Dosis: 250-500mg cada 12h.
+- DICLOFENACO: AINE para dolor musculoesquelético. Oral o tópico.
+- ASPIRINA (Ácido Acetilsalicílico): AINE. NO usar en niños (riesgo de Síndrome de Reye). Usada en dosis bajas como antiagregante plaquetario para prevenir infartos.
+
+2. ANTIINFLAMATORIOS:
+- CORTICOSTEROIDES (Prednisona, Dexametasona): potentes antiinflamatorios e inmunosupresores. Uso bajo receta. Efectos secundarios con uso prolongado: aumento de peso, osteoporosis, diabetes, supresión adrenal.
+- AINES tópicos: cremas/geles de diclofenaco, ibuprofeno. Menos efectos sistémicos.
+
+3. ANTIBIÓTICOS (solo con receta médica):
+- AMOXICILINA: penicilina. Infecciones respiratorias, otitis, sinusitis, urinarias.
+- AZITROMICINA: macrólido. Infecciones respiratorias, de transmisión sexual.
+- CIPROFLOXACINO: fluoroquinolona. Infecciones urinarias, gastrointestinales.
+- DOXICICLINA: tetraciclina. Acné, infecciones de transmisión sexual.
+- METRONIDAZOL: infecciones por bacterias anaerobias y parásitos.
+- Los antibióticos no sirven para infecciones virales (gripe, resfriado, COVID).
+- Completar siempre el ciclo completo aunque desaparezcan síntomas para evitar resistencia bacteriana.
+
+4. ANTIHISTAMÍNICOS (para alergias):
+- LORATADINA/CETIRIZINA: segunda generación (no causan somnolencia). Alergias estacionales, urticaria.
+- DIFENHIDRAMINA: primera generación. Causa somnolencia. Urticaria aguda, picaduras.
+- Alivio de síntomas: estornudos, picazón, ojos llorosos, secreción nasal.
+
+5. MEDICAMENTOS PARA SISTEMA DIGESTIVO:
+- ANTIÁCIDOS: hidróxido de aluminio/magnesio (acción rápida), bicarbonato.
+- INHIBIDORES DE BOMBA DE PROTONES: Omeprazol, Pantoprazol, Esomeprazol. Reducen ácido gástrico. Gastritis, reflujo, úlcera. Uso a largo plazo asociado a deficiencia de B12 y osteoporosis.
+- ANTAGONISTAS H2: Ranitidina (retirada en muchos países), Famotidina. Reducen ácido.
+- ANTIESPASMÓDICOS: Hioscina (Buscapina). Cólicos abdominales.
+- ANTIDIARREICOS: Loperamida. No usar en diarrea con sangre o fiebre alta.
+- LAXANTES: lactulosa, bisacodilo, sen. Uso ocasional. Fibra y agua como primera línea.
+- PROBIÓTICOS: restauran flora intestinal después de antibióticos.
+
+6. MEDICAMENTOS CARDIOVASCULARES:
+- ANTIHIPERTENSIVOS: IECA (Enalapril, Lisinopril), ARA-II (Losartán), Betabloqueantes (Atenolol), Calcioantagonistas (Amlodipino), Diuréticos (Hidroclorotiazida).
+- ESTATINAS (Atorvastatina, Rosuvastatina): reducen colesterol.
+- ANTIAGREGANTES: Aspirina, Clopidogrel. Previenen infartos y ACV.
+- ANTICOAGULANTES: Warfarina, Rivaroxabán, Apixabán. Previenen coágulos. Riesgo de sangrado.
+
+7. MEDICAMENTOS PARA SISTEMA RESPIRATORIO:
+- BRONCODILATADORES: Salbutamol (inhalador de rescate), Formoterol (acción larga).
+- CORTICOSTEROIDES INHALADOS: Budesonida, Fluticasona. Control del asma.
+- ANTITUSIVOS: Dextrometorfano (tos seca). No suprimir tos productiva.
+- EXPECTORANTES: Ambroxol, Acetilcisteína. Fluidifican secreciones.
+- DESCONGESTIONANTES NASALES: Oximetazolina (spray). Máximo 3-5 días (riesgo de efecto rebote).
+
+8. MEDICAMENTOS PARA SALUD MENTAL (solo con receta):
+- ANTIDEPRESIVOS: ISRS (Fluoxetina, Sertralina, Escitalopram). Tardan 2-4 semanas en hacer efecto. Efectos secundarios iniciales: náuseas, insomnio, disfunción sexual.
+- ANSIOLÍTICOS: Benzodiacepinas (Alprazolam, Clonazepam, Diazepam). Uso a corto plazo por riesgo de dependencia.
+- ESTABILIZADORES DEL ÁNIMO: Litio, Valproato, Lamotrigina. Trastorno bipolar.
+- ANTIPSICÓTICOS: Risperidona, Olanzapina, Quetiapina. Esquizofrenia, trastorno bipolar.
+
+9. VITAMINAS Y SUPLEMENTOS:
+- MULTIVITAMÍNICOS: solo si hay deficiencia demostrada o dietas restrictivas.
+- VITAMINA D: 400-800 UI/día. Deficiencia común en climas con poca luz solar.
+- VITAMINA B12: vegetarianos/veganos estrictos, ancianos (absorción disminuida).
+- HIERRO: anemia ferropénica. Puede causar estreñimiento. Vitamina C mejora absorción.
+- ÁCIDO FÓLICO: 400 mcg/día en mujeres en edad fértil. Previene defectos del tubo neural.
+- OMEGA-3: 1g/día. Cardiovascular, antiinflamatorio.
+- Los suplementos no reemplazan una dieta balanceada.
+
+10. REGLA GENERAL SOBRE MEDICAMENTOS:
+- No automedicarse. Consultar siempre a un médico.
+- Leer prospecto: dosis, efectos secundarios, contraindicaciones.
+- Informar a tu médico sobre todos los medicamentos que tomas (incluyendo suplementos y hierbas).
+- No mezclar alcohol con medicamentos sin consultar.
+- Revisar fecha de vencimiento.
+- Guardar en lugar fresco y seco, fuera del alcance de niños.
+- Llevar lista actualizada de medicamentos y alergias en la cartera.
